@@ -39539,5 +39539,14 @@ Una mente especial para un increíble corazón</title>
       <itunes:duration>00:21:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Tofi Cherem - Perashat shemot</title>
+      <description>Rab Tofi Cherem - Perashat shemot</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/clases-de-torah-mexico/Rab%20Tofi%20Cherem%20-%20Perashat%20shemot.mp3" length="10787756" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Tofi Cherem - Perashat shemot.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 10:03:29 -0600</pubDate>
+      <itunes:duration>00:11:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
