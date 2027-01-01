@@ -39449,5 +39449,14 @@ Una mente especial para un increíble corazón</title>
       <itunes:duration>00:27:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Tzvi Klor - Parshat Shemot</title>
+      <description>Rab Tzvi Klor - Parshat Shemot</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/clases-de-torah-mexico/Rab%20Tzvi%20Klor%20-%20Parshat%20Shemot.mp3" length="8378740" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Tzvi Klor - Parshat Shemot.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 18:05:49 -0600</pubDate>
+      <itunes:duration>00:11:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
