@@ -39494,5 +39494,14 @@ Una mente especial para un increíble corazón</title>
       <itunes:duration>00:11:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Tofi Cherem - Comida y bebida, parte 3</title>
+      <description>Rab Tofi Cherem - Comida y bebida, parte 3</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/clases-de-torah-mexico/Rab%20Tofi%20Cherem%20-%20Comida%20y%20bebida%2C%20parte%203.mp3" length="13810988" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Tofi Cherem - Comida y bebida, parte 3.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 21:34:38 -0600</pubDate>
+      <itunes:duration>00:14:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
